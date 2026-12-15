@@ -79,8 +79,6 @@ Alternatively, use the Live Server extension in Visual Studio Code for local dev
 
 **Mohamed Yaseen**
 
-B.E. Computer Science and Engineering (AI & ML) | 2026
-
 - GitHub: [@yasnxx](https://github.com/yasnxx)
 
 ---
